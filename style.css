@@ -446,3 +446,5 @@ article h2 {
     transition: none !important;
   }
 }
+
+@media (pointer:coarse){.photos img,.project:hover img{filter:none}}

@@ -25,7 +25,7 @@ function advance(step) {
 function showProject(index) {
   const card = cards[index];
   const photo = card.querySelector("img");
-  select("dialog img").src = photo.src;
+  select("dialog img").src = photo.currentSrc || photo.src;
   select("dialog img").alt = photo.alt;
   select("#title").textContent = card.querySelector(".name").textContent;
   select("dialog small").textContent = card.querySelector("small").textContent;
