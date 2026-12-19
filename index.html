@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ruang — Architecture & Interiors | Design concept</title>
+    <meta
+      name="description"
+      content="Explore Ruang, a fictional Kuala Lumpur architecture and interiors practice. An independent web design concept."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="home" aria-label="Featured projects">
+        <div class="photos">
+          <img
+            class="active"
+            src="canopy.webp"
+            alt=""
+            fetchpriority="high"
+          /><img src="arc.webp" alt="" /><img src="courtyard.webp" alt="" />
+        </div>
+        <header>
+          <a href="#home" class="brand"
+            ><svg
+              width="44"
+              height="42"
+              viewBox="0 0 44 42"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M1 40V12L19 2v6L7 15v25zm11 0V18L30 8v6l-12 7v19zm11 0V24l18-10v26h-6V24l-6 3.5V40z"
+              /></svg
+            >Ruang</a
+          >
+          <nav id="nav">
+            <a href="#work">Projects</a><a href="#practice">Practice</a
+            ><a href="#services">Services</a
+            ><a class="contact" href="#contact">Get in touch ↗</a>
+          </nav>
+          <a href="#contact" class="contact">Get in touch <span>↗</span></a>
+          <button id="menu" aria-controls="nav" aria-expanded="false">
+            Menu
+          </button>
+        </header>
+        <div class="intro">
+          <div class="label">Architecture &amp; Interiors</div>
+          <h1>Space to<br /><i>breathe.</i></h1>
+          <a href="#work" class="link">Explore projects <span>↓</span></a>
+        </div>
+        <div class="rail">
+          <div class="controls">
+            <button aria-label="Previous project" id="prev">←</button
+            ><button aria-label="Next project" id="next">→</button>
+            <div class="counter">
+              <b>01</b>
+              <div class="track"></div>
+              03
+            </div>
+          </div>
+          <button class="featured" aria-live="polite">
+            <span
+              >Canopy House<small>Residential &nbsp; / &nbsp; 2026</small></span
+            ><span class="round">↗</span>
+          </button>
+        </div>
+      </section>
+      <section class="block" id="work">
+        <div class="label">Portfolio</div>
+        <h2>Selected <i>projects</i></h2>
+        <div class="grid">
+          <button class="project">
+            <img
+              src="canopy.webp"
+              alt="A two-storey home lit at dusk beneath a mature tree"
+            /><strong class="name">Canopy House</strong> <span>↗</span
+            ><small>Residential &nbsp; / &nbsp; 2026</small>
+          </button>
+          <button class="project">
+            <img
+              src="arc.webp"
+              alt="Curved office floors framing a strip of sky"
+            /><strong class="name">Arc Exchange</strong> <span>↗</span
+            ><small>Commercial &nbsp; / &nbsp; 2025</small>
+          </button>
+          <button class="project">
+            <img
+              src="courtyard.webp"
+              alt="A dining table beside a sunlit glazed partition"
+            /><strong class="name">Courtyard Suite</strong> <span>↗</span
+            ><small>Interiors &nbsp; / &nbsp; 2024</small>
+          </button>
+        </div>
+      </section>
+      <section class="block" id="practice">
+        <img
+          src="studio.webp"
+          alt="A geometric facade catching the afternoon light"
+          loading="lazy"
+        />
+        <div>
+          <div class="label">The practice</div>
+          <h2>Life in the <i>tropics.</i></h2>
+          <p>
+            Ruang is an architecture and interiors studio based in Kuala Lumpur.
+            Our first visit to a site often lasts until late afternoon. That’s
+            when we learn where the heat settles, which rooms catch the breeze
+            and where people gather.
+          </p>
+          <div id="services">
+            <details>
+              <summary>Architecture</summary>
+              <p>
+                From the first site sketch to construction drawings and site
+                visits, we design private homes and commercial buildings around
+                shade, airflow and daily use.
+              </p>
+            </details>
+            <details>
+              <summary>Interior design</summary>
+              <p>
+                We plan the sequence of rooms, draw custom joinery and select
+                finishes, lighting and furniture with our clients.
+              </p>
+            </details>
+            <details>
+              <summary>Adaptive reuse</summary>
+              <p>
+                We survey existing buildings, identify what can stay and map out
+                how new uses can fit within the original structure.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <footer id="contact">
+        <div class="label">Get in touch</div>
+        <h2>Tell us about <i>your site.</i></h2>
+        <a class="link" href="mailto:studio@ruang.example"
+          >studio@ruang.example <span>↗</span></a
+        >
+        <div class="end">
+          <div>
+            Ruang — Fictional practice · Portfolio concept<br />Sample contact
+            address only
+          </div>
+          <a href="#home">Back to top ↑</a>
+        </div>
+      </footer>
+    </main>
+    <dialog aria-labelledby="title">
+      <form method="dialog"><button aria-label="Close project">×</button></form>
+      <img alt="" />
+      <article>
+        <small></small>
+        <h2 id="title"></h2>
+        <p></p>
+      </article>
+    </dialog>
+  </body>
+</html>
