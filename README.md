@@ -1,6 +1,6 @@
 # Ruang — Architecture & Interiors
 
-A self-initiated web design study for a fictional Kuala Lumpur practice. All project names, dates and design narratives are illustrative. The sample email address does not accept mail.
+A self-initiated web design study for a fictional Kuala Lumpur practice. All project names, dates and design narratives are illustrative. The WhatsApp link is for Xthink design enquiries.
 
 The opening view pairs an architectural photograph with a two-line headline. The project switcher stays in place as the images change. Visitors can open a project directly from the cover or browse the complete index below.
 
