@@ -676,7 +676,7 @@ dialog[open] { animation: enter .4s ease-out; }
   position: sticky;
   top: 0;
   height: 100svh;
-  background: center / cover url("walk-0.webp");
+  background: center / cover url("walk-0.webp?v=4");
   isolation: isolate;
 }
 .view canvas, .view::after {
