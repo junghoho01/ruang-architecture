@@ -8,11 +8,12 @@
       name="description"
       content="探索吉隆坡虚构建筑与室内设计事务所 Ruang 的概念网站。"
     />
-    <link rel="stylesheet" href="../style.css" />
-    <script src="../site.js" defer></script>
+    <link rel="stylesheet" href="../style.css?v=2" />
+    <script src="../site.js?v=2" defer></script>
   </head>
   <body>
     <main>
+      <div class="drawing-stage">
       <section class="hero" id="home" aria-label="精选项目">
         <div class="photos">
           <img
@@ -21,6 +22,19 @@
             alt=""
             fetchpriority="high"
           /><img src="../arc.webp" srcset="../arc-mobile.webp 1200w, ../arc.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw" alt="" /><img src="../courtyard.webp" srcset="../courtyard-mobile.webp 1200w, ../courtyard.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw" alt="" />
+        </div>
+        <div class="drawing" aria-hidden="true">
+          <div class="sheet">
+            <img src="../canopy.svg" class="active" alt="" />
+            <img src="../arc.svg" alt="" />
+            <img src="../courtyard.svg" alt="" />
+          </div>
+        </div>
+        <div class="ruler">
+          <button id="split" role="slider" aria-label="图纸显示比例" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25">
+            <svg width="28" height="18" viewBox="0 0 28 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 4L3 9L8 14M20 4L25 9L20 14M14 1V17"/></svg>
+          </button>
+          <span>拖动对比</span>
         </div>
         <header>
           <a href="#home" class="brand"
@@ -51,6 +65,8 @@
           <h1>让空间<br /><i>呼吸。</i></h1>
           <a href="#work" class="link">浏览项目 <span>↓</span></a>
         </div>
+        <div class="plate" aria-hidden="true">R — <b>01</b> &nbsp; / &nbsp; 透视图</div>
+        <div class="annotation" aria-hidden="true"><i></i></div>
         <div class="rail">
           <div class="controls">
             <button aria-label="上一个项目" id="prev">←</button
@@ -68,27 +84,28 @@
           </button>
         </div>
       </section>
+      </div>
       <section class="block" id="work">
-        <div class="label">作品集</div>
+        <div class="label">吉隆坡 &nbsp; / &nbsp; 2024–26</div>
         <h2>精选 <i>项目</i></h2>
         <div class="grid">
           <button class="project">
             <img
-              src="../canopy.webp" srcset="../canopy-mobile.webp 1200w, ../canopy.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
+              loading="lazy" src="../canopy.webp" srcset="../canopy-mobile.webp 1200w, ../canopy.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
               alt="暮色中大树下亮起灯光的两层住宅"
             /><strong class="name">树冠之家</strong> <span>↗</span
             ><small>住宅 / 2026</small>
           </button>
           <button class="project">
             <img
-              src="../arc.webp" srcset="../arc-mobile.webp 1200w, ../arc.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
+              loading="lazy" src="../arc.webp" srcset="../arc-mobile.webp 1200w, ../arc.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
               alt="弧形办公楼之间的一线天空"
             /><strong class="name">弧庭办公楼</strong> <span>↗</span
             ><small>商业 / 2025</small>
           </button>
           <button class="project">
             <img
-              src="../courtyard.webp" srcset="../courtyard-mobile.webp 1200w, ../courtyard.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
+              loading="lazy" src="../courtyard.webp" srcset="../courtyard-mobile.webp 1200w, ../courtyard.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
               alt="阳光照在玻璃隔断旁的餐桌上"
             /><strong class="name">庭院套房</strong> <span>↗</span
             ><small>室内 / 2024</small>
@@ -149,6 +166,10 @@
         <small></small>
         <h2 id="title"></h2>
         <p></p>
+        <div class="pager">
+          <button id="trace">查看图纸</button>
+          <button id="more">下一个项目 →</button>
+        </div>
       </article>
     </dialog>
   </body>

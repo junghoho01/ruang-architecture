@@ -8,11 +8,12 @@
       name="description"
       content="Explore Ruang, a fictional Kuala Lumpur architecture and interiors practice. An independent web design concept."
     />
-    <link rel="stylesheet" href="style.css" />
-    <script src="site.js" defer></script>
+    <link rel="stylesheet" href="style.css?v=2" />
+    <script src="site.js?v=2" defer></script>
   </head>
   <body>
     <main>
+      <div class="drawing-stage">
       <section class="hero" id="home" aria-label="Featured projects">
         <div class="photos">
           <img
@@ -21,6 +22,19 @@
             alt=""
             fetchpriority="high"
           /><img src="arc.webp" srcset="arc-mobile.webp 1200w, arc.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw" alt="" /><img src="courtyard.webp" srcset="courtyard-mobile.webp 1200w, courtyard.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw" alt="" />
+        </div>
+        <div class="drawing" aria-hidden="true">
+          <div class="sheet">
+            <img src="canopy.svg" class="active" alt="" />
+            <img src="arc.svg" alt="" />
+            <img src="courtyard.svg" alt="" />
+          </div>
+        </div>
+        <div class="ruler">
+          <button id="split" role="slider" aria-label="Drawing coverage" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25">
+            <svg width="28" height="18" viewBox="0 0 28 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 4L3 9L8 14M20 4L25 9L20 14M14 1V17"/></svg>
+          </button>
+          <span>Drag to compare</span>
         </div>
         <header>
           <a href="#home" class="brand"
@@ -51,6 +65,8 @@
           <h1>Space to<br /><i>breathe.</i></h1>
           <a href="#work" class="link">Explore projects <span>↓</span></a>
         </div>
+        <div class="plate" aria-hidden="true">R — <b>01</b> &nbsp; / &nbsp; Perspective study</div>
+        <div class="annotation" aria-hidden="true"><i></i></div>
         <div class="rail">
           <div class="controls">
             <button aria-label="Previous project" id="prev">←</button
@@ -68,27 +84,28 @@
           </button>
         </div>
       </section>
+      </div>
       <section class="block" id="work">
-        <div class="label">Portfolio</div>
+        <div class="label">Kuala Lumpur &nbsp; / &nbsp; 2024–26</div>
         <h2>Selected <i>projects</i></h2>
         <div class="grid">
           <button class="project">
             <img
-              src="canopy.webp" srcset="canopy-mobile.webp 1200w, canopy.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
+              loading="lazy" src="canopy.webp" srcset="canopy-mobile.webp 1200w, canopy.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
               alt="A two-storey home lit at dusk beneath a mature tree"
             /><strong class="name">Canopy House</strong> <span>↗</span
             ><small>Residential &nbsp; / &nbsp; 2026</small>
           </button>
           <button class="project">
             <img
-              src="arc.webp" srcset="arc-mobile.webp 1200w, arc.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
+              loading="lazy" src="arc.webp" srcset="arc-mobile.webp 1200w, arc.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
               alt="Curved office floors framing a strip of sky"
             /><strong class="name">Arc Exchange</strong> <span>↗</span
             ><small>Commercial &nbsp; / &nbsp; 2025</small>
           </button>
           <button class="project">
             <img
-              src="courtyard.webp" srcset="courtyard-mobile.webp 1200w, courtyard.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
+              loading="lazy" src="courtyard.webp" srcset="courtyard-mobile.webp 1200w, courtyard.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
               alt="A dining table beside a sunlit glazed partition"
             /><strong class="name">Courtyard Suite</strong> <span>↗</span
             ><small>Interiors &nbsp; / &nbsp; 2024</small>
@@ -156,6 +173,10 @@
         <small></small>
         <h2 id="title"></h2>
         <p></p>
+        <div class="pager">
+          <button id="trace">View drawing</button>
+          <button id="more">Next project →</button>
+        </div>
       </article>
     </dialog>
   </body>

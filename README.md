@@ -14,3 +14,5 @@ Photos are used under the [Unsplash License](https://unsplash.com/license). They
 - [arc](https://images.unsplash.com/photo-1518005020951-eccb494ad742)
 - [studio](https://images.unsplash.com/photo-1487958449943-2429e8be8625)
 - [canopy](https://images.unsplash.com/photo-1600585154340-be6161a56a0c)
+
+The three perspective studies are custom SVG illustrations using the same aspect ratios as the photographs. The comparison slider supports dragging and arrow keys. Reduced motion disables the scroll-driven reveal while leaving manual comparison available. Both the English page and the Simplified Chinese page at `zh/` use the same illustrations and interaction code.
