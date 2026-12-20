@@ -572,15 +572,22 @@ h1 i { color: #ffdda9; }
 .project:nth-child(2):before { content: "02"; }
 .project:nth-child(3):before { content: "03"; }
 @media (min-width: 761px) {
-  .project:nth-child(2) { margin-top: 13vw; grid-row: span 2; }
+  .grid {
+    grid-template-areas:
+      "house arc"
+      "suite arc"
+      "suite drawing";
+    grid-template-rows: auto 1fr auto;
+  }
+  .project:first-child { grid-area: house; }
+  .project:nth-child(2) { grid-area: arc; margin-top: 13vw; }
   .project:nth-child(2) img { aspect-ratio: .74; }
-  .project:nth-child(3) { width: 82%; justify-self: end; }
+  .project:nth-child(3) { grid-area: suite; width: 82%; place-self: end; }
   .project:nth-child(3) img { aspect-ratio: 1.12; }
   .grid:after {
     content: "";
-    position: absolute;
-    right: 0;
-    bottom: 0;
+    grid-area: drawing;
+    place-self: end;
     height: 17vw;
     width: 32vw;
     background: url("courtyard.svg") center 60% / cover;
