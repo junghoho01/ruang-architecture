@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ruang — 建筑与室内设计｜概念作品</title>
+    <meta
+      name="description"
+      content="探索吉隆坡虚构建筑与室内设计事务所 Ruang 的概念网站。"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <script src="../site.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="home" aria-label="精选项目">
+        <div class="photos">
+          <img
+            class="active"
+            src="../canopy.webp" srcset="../canopy-mobile.webp 1200w, ../canopy.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
+            alt=""
+            fetchpriority="high"
+          /><img src="../arc.webp" srcset="../arc-mobile.webp 1200w, ../arc.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw" alt="" /><img src="../courtyard.webp" srcset="../courtyard-mobile.webp 1200w, ../courtyard.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw" alt="" />
+        </div>
+        <header>
+          <a href="#home" class="brand"
+            ><svg
+              width="44"
+              height="42"
+              viewBox="0 0 44 42"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M1 40V12L19 2v6L7 15v25zm11 0V18L30 8v6l-12 7v19zm11 0V24l18-10v26h-6V24l-6 3.5V40z"
+              /></svg
+            >Ruang</a
+          >
+          <nav id="nav">
+            <a href="#work">项目</a><a href="#practice">关于我们</a
+            ><a href="#services">服务</a
+            ><a class="contact" href="#contact">联系我们 ↗</a>
+          </nav>
+          <a class="language" lang="en" hreflang="en" href="../">EN</a><a href="#contact" class="contact">联系我们 <span>↗</span></a>
+          <button id="menu" aria-controls="nav" aria-expanded="false">
+            菜单
+          </button>
+        </header>
+        <div class="intro">
+          <div class="label">建筑与室内设计</div>
+          <h1>让空间<br /><i>呼吸。</i></h1>
+          <a href="#work" class="link">浏览项目 <span>↓</span></a>
+        </div>
+        <div class="rail">
+          <div class="controls">
+            <button aria-label="上一个项目" id="prev">←</button
+            ><button aria-label="下一个项目" id="next">→</button>
+            <div class="counter">
+              <b>01</b>
+              <div class="track"></div>
+              03
+            </div>
+          </div>
+          <button class="featured" aria-live="polite">
+            <span
+              >树冠之家<small>住宅 / 2026</small></span
+            ><span class="round">↗</span>
+          </button>
+        </div>
+      </section>
+      <section class="block" id="work">
+        <div class="label">作品集</div>
+        <h2>精选 <i>项目</i></h2>
+        <div class="grid">
+          <button class="project">
+            <img
+              src="../canopy.webp" srcset="../canopy-mobile.webp 1200w, ../canopy.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
+              alt="暮色中大树下亮起灯光的两层住宅"
+            /><strong class="name">树冠之家</strong> <span>↗</span
+            ><small>住宅 / 2026</small>
+          </button>
+          <button class="project">
+            <img
+              src="../arc.webp" srcset="../arc-mobile.webp 1200w, ../arc.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
+              alt="弧形办公楼之间的一线天空"
+            /><strong class="name">弧庭办公楼</strong> <span>↗</span
+            ><small>商业 / 2025</small>
+          </button>
+          <button class="project">
+            <img
+              src="../courtyard.webp" srcset="../courtyard-mobile.webp 1200w, ../courtyard.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
+              alt="阳光照在玻璃隔断旁的餐桌上"
+            /><strong class="name">庭院套房</strong> <span>↗</span
+            ><small>室内 / 2024</small>
+          </button>
+        </div>
+      </section>
+      <section class="block" id="practice">
+        <img
+          src="../studio.webp" srcset="../studio-mobile.webp 1200w, ../studio.webp 2200w" sizes="(max-width: 760px) 85vw, 100vw"
+          alt="午后阳光下的几何立面"
+          loading="lazy"
+        />
+        <div>
+          <div class="label">关于事务所</div>
+          <h2>生活在 <i>热带。</i></h2>
+          <p>
+            Ruang 是一家位于吉隆坡的建筑与室内设计事务所。第一次踏勘现场，我们常常待到傍晚。那时才能看出哪里积热、哪间房能迎来微风，以及人们喜欢在哪里相聚。
+          </p>
+          <div id="services">
+            <details>
+              <summary>建筑设计</summary>
+              <p>
+                从现场草图、施工图到工地跟进，我们围绕遮阳、通风与日常使用来设计私人住宅和商业建筑。
+              </p>
+            </details>
+            <details>
+              <summary>室内设计</summary>
+              <p>
+                我们规划房间之间的动线，绘制定制木作图纸，并与业主一起挑选饰面、灯具和家具。
+              </p>
+            </details>
+            <details>
+              <summary>旧建筑改造</summary>
+              <p>
+                我们勘察现有建筑，判断哪些部分值得保留，再为原有结构找到适合的新用途。
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <footer id="contact">
+        <div class="label">联系设计师</div>
+        <h2>想做一个 <i>网站？</i></h2>
+        <a class="link" href="https://wa.me/601157006304" target="_blank" rel="noopener">通过 WhatsApp 联系 Xthink <span>↗</span></a
+        >
+        <div class="end">
+          <div>
+            Ruang 为虚构事务所。<br />网站概念设计由 Xthink 创作。
+          </div>
+          <a href="#home">回到顶部 ↑</a>
+        </div>
+      </footer>
+    </main>
+    <dialog aria-labelledby="title">
+      <form method="dialog"><button aria-label="关闭项目">×</button></form>
+      <img alt="" />
+      <article>
+        <small></small>
+        <h2 id="title"></h2>
+        <p></p>
+      </article>
+    </dialog>
+  </body>
+</html>
