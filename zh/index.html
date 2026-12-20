@@ -8,8 +8,9 @@
       name="description"
       content="探索吉隆坡虚构建筑与室内设计事务所 Ruang 的概念网站。"
     />
-    <link rel="stylesheet" href="../style.css?v=2" />
+    <link rel="stylesheet" href="../style.css?v=3" />
     <script src="../site.js?v=2" defer></script>
+    <script src="../walk.js" defer></script>
   </head>
   <body>
     <main>
@@ -51,7 +52,7 @@
             >Ruang</a
           >
           <nav id="nav">
-            <a href="#work">项目</a><a href="#practice">关于我们</a
+            <a href="#walk">漫游</a><a href="#work">项目</a><a href="#practice">关于我们</a
             ><a href="#services">服务</a
             ><a class="contact" href="#contact">联系我们 ↗</a>
           </nav>
@@ -63,7 +64,7 @@
         <div class="intro">
           <div class="label">建筑与室内设计</div>
           <h1>让空间<br /><i>呼吸。</i></h1>
-          <a href="#work" class="link">浏览项目 <span>↓</span></a>
+          <a href="#walk" class="link">走进屋内 <span>↓</span></a>
         </div>
         <div class="plate" aria-hidden="true">R — <b>01</b> &nbsp; / &nbsp; 透视图</div>
         <div class="annotation" aria-hidden="true"><i></i></div>
@@ -85,6 +86,24 @@
         </div>
       </section>
       </div>
+      <section id="walk" aria-label="树冠之家概念漫游">
+        <div class="view">
+          <canvas aria-hidden="true"></canvas>
+          <div class="walk-top">
+            <div class="label">树冠之家 · 三维概念设计</div>
+            <a href="#work">跳过漫游 ↓</a>
+          </div>
+          <div class="walk-bottom">
+            <div class="walk-caption">
+              <small><span class="step">01</span> &nbsp; / &nbsp; 04</small>
+              <h2>花园</h2>
+            </div>
+            <span class="walk-hint">滚动漫游 ↓</span>
+            <div class="stops"><button data-stop="0" title="花园" aria-label="花园">01</button><button data-stop="0.27" title="玄关" aria-label="玄关">02</button><button data-stop="0.46" title="客厅" aria-label="客厅">03</button><button data-stop="0.94" title="餐厅" aria-label="餐厅">04</button></div>
+          </div>
+          <div class="walk-line"><i></i></div>
+        </div>
+      </section>
       <section class="block" id="work">
         <div class="label">吉隆坡 &nbsp; / &nbsp; 2024–26</div>
         <h2>精选 <i>项目</i></h2>

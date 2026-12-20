@@ -16,3 +16,5 @@ Photos are used under the [Unsplash License](https://unsplash.com/license). They
 - [canopy](https://images.unsplash.com/photo-1600585154340-be6161a56a0c)
 
 The three perspective studies are custom SVG illustrations using the same aspect ratios as the photographs. The comparison slider supports dragging and arrow keys. Reduced motion disables the scroll-driven reveal while leaving manual comparison available. Both the English page and the Simplified Chinese page at `zh/` use the same illustrations and interaction code.
+
+The second section is an original 3D interpretation of Canopy House, not a measured reconstruction. The WebGL 2 model, camera path and sunlight pass live in walk.js. Its four stops also work with reduced motion. Browsers without WebGL use local stills rendered from the model.
